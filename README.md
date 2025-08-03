@@ -52,9 +52,12 @@ pip install streamlit requests
 
 # Run the Streamlit app
 streamlit run app.py
+
+🧪 Running Tests
 cd backend
 pytest tests/
 
+📁 Project Structure
 expense_tracking_app/
 │
 ├── backend/
