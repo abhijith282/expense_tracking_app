@@ -1,0 +1,42 @@
+2025-07-26 15:23:36,224 - db_helper - INFO - fetch_expense_for_date called with 2024-08-01 
+2025-07-27 20:30:45,589 - db_helper - INFO - fetch_expense_for_date called with 2024-08-01 
+2025-07-27 20:46:52,184 - db_helper - INFO - fetch_expense_for_date called with 2024-08-01 
+2025-07-27 20:47:03,179 - db_helper - INFO - fetch_expense_for_date called with 2024-08-01 
+2025-07-27 20:47:41,127 - db_helper - INFO - fetch_expense_for_date called with 2024-08-01 
+2025-07-27 20:57:30,236 - db_helper - INFO - fetch_expense_for_date called with 2024-08-01 
+2025-07-27 20:58:06,257 - db_helper - INFO - fetch_expense_for_date called with 2024-08-01 
+2025-07-27 20:59:30,344 - db_helper - INFO - fetch_expense_for_date called with 2024-08-01 
+2025-07-27 20:59:40,267 - db_helper - INFO - fetch_expense_for_date called with 2024-08-02 
+2025-07-27 20:59:41,534 - db_helper - INFO - fetch_expense_for_date called with 2024-08-02 
+2025-07-27 21:00:00,606 - db_helper - INFO - fetch_expense_for_date called with 2024-08-01 
+2025-07-27 21:02:10,928 - db_helper - INFO - fetch_expense_for_date called with 2024-08-01 
+2025-07-27 21:03:48,869 - db_helper - INFO - fetch_expense_for_date called with 2024-08-01 
+2025-07-27 21:05:51,811 - db_helper - INFO - fetch_expense_for_date called with 2024-08-01 
+2025-07-27 21:06:01,171 - db_helper - INFO - fetch_expense_for_date called with 2024-08-01 
+2025-07-27 21:08:16,603 - db_helper - INFO - fetch_expense_for_date called with 2024-08-01 
+2025-07-27 21:12:28,856 - db_helper - INFO - fetch_expense_for_date called with 2024-08-01 
+2025-07-27 21:15:32,342 - db_helper - INFO - fetch_expense_for_date called with 2024-08-01 
+2025-07-27 21:20:05,618 - db_helper - INFO - fetch_expense_for_date called with 2024-08-01 
+2025-07-27 21:25:01,325 - db_helper - INFO - fetch_expense_for_date called with 2024-08-01 
+2025-07-27 21:29:40,258 - db_helper - INFO - fetch_expense_for_date called with 2024-08-01 
+2025-07-27 21:43:54,228 - db_helper - INFO - fetch_expense_for_date called with 2024-08-01 
+2025-07-27 21:45:09,357 - db_helper - INFO - fetch_expense_for_date called with 2024-08-01 
+2025-07-27 21:49:56,391 - db_helper - INFO - fetch_expense_for_date called with 2024-08-01 
+2025-07-27 21:51:09,570 - db_helper - INFO - fetch_expense_for_date called with 2024-08-25 
+2025-07-27 21:51:20,285 - db_helper - INFO - fetch_expense_for_date called with 2024-08-01 
+2025-07-27 21:52:52,815 - db_helper - INFO - fetch_expense_for_date called with 2024-08-01 
+2025-07-27 21:53:01,348 - db_helper - INFO - fetch_expense_for_date called with 2024-08-02 
+2025-07-27 21:54:16,832 - db_helper - INFO - fetch_expense_for_date called with 2024-08-25 
+2025-07-27 21:54:29,162 - db_helper - INFO - fetch_expense_for_date called with 2024-08-01 
+2025-07-27 21:59:57,106 - db_helper - INFO - fetch_expense_for_date called with 2024-08-01 
+2025-07-27 22:00:02,177 - db_helper - INFO - fetch_expense_for_date called with 2024-08-01 
+2025-07-27 22:00:04,596 - db_helper - INFO - fetch_expense_for_date called with 2024-08-07 
+2025-07-27 22:02:10,805 - db_helper - INFO - fetch_expense_for_date called with 2024-08-07 
+2025-07-27 22:02:13,015 - db_helper - INFO - delete_expense_for_date called with 2024-08-07 
+2025-07-27 22:02:13,121 - db_helper - INFO - insert_expense_for_ called with date: 2024-08-07, amount: 300.0, category: Shopping, notes: bought apples 
+2025-07-27 22:02:13,437 - db_helper - INFO - insert_expense_for_ called with date: 2024-08-07, amount: 550.0, category: Food, notes: eat loaded fries 
+2025-07-27 22:02:13,593 - db_helper - INFO - insert_expense_for_ called with date: 2024-08-07, amount: 500.0, category: Entertainment, notes: watched narasimha 
+2025-07-27 22:02:14,125 - db_helper - INFO - insert_expense_for_ called with date: 2024-08-07, amount: 250.0, category: Other, notes: bike wash 
+2025-07-27 22:02:14,358 - db_helper - INFO - insert_expense_for_ called with date: 2024-08-07, amount: 50.0, category: Food, notes: coco juice 
+2025-07-27 23:19:41,677 - db_helper - INFO - fetch_expense_summary called with start: 2024-08-01 end: 2024-08-05
+2025-07-27 23:40:51,841 - db_helper - INFO - fetch_expense_summary called with start: 2024-08-01 end: 2024-08-05

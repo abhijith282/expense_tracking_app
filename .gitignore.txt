@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Environments
+venv/
+env/
+
+# VSCode/IDE
+.vscode/
+.idea/
+
+# Testing and Caching
+.pytest_cache/
+*.db
+*.sqlite3
+
+# Env secrets
+.env
+
+# OS junk
+.DS_Store
+Thumbs.db
